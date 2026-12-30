@@ -221,16 +221,18 @@ nav a:hover {
   padding-top: 10px;
   width: 100%;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 10px;
   align-items: flex-start;
 }
 
 #bio .bio-image-container img {
-  width: auto;
+  flex: 1;
+  min-width: 0;
+  width: 0;
   height: 250px;
-  max-width: 100%;
   object-fit: contain;
+  border-radius: 10px;
 }
 
 /* Smaller screens */
